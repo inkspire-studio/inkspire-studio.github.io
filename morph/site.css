@@ -108,6 +108,11 @@ p { text-wrap: pretty; }
 .device.square { border-radius: 6%; padding: 1.8%; }
 .device.square img { border-radius: 4.6%; }
 
+/* Banner */
+
+.banner { padding-top: 2.5rem; }
+.banner img { display: block; width: 100%; height: auto; border-radius: 1.25rem; box-shadow: var(--shadow); }
+
 /* Hero */
 
 .hero { padding: 4.5rem 0 5rem; }
@@ -228,6 +233,7 @@ p { text-wrap: pretty; }
   .site-nav { gap: .9rem; }
   .site-nav .button { display: none; }
   .wordmark span { display: none; }
+  .banner { display: none; }
   .phones { gap: .75rem; }
   .strip {
     grid-template-columns: repeat(5, 9.5rem); gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory;
