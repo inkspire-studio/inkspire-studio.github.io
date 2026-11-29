@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="icon_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#091136"/>
+      <stop offset="55%" stop-color="#030720"/>
+      <stop offset="100%" stop-color="#010417"/>
+    </radialGradient>
+    <radialGradient id="icon_glow" cx="50%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#FF5B14" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#FF3D00" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#010417" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#icon_bg)"/>
+  <rect width="512" height="512" fill="url(#icon_glow)"/>
+  
+  <defs>
+    <linearGradient id="icon_grad_upper" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#FF1208"/>
+      <stop offset="52%" stop-color="#FE3B0B"/>
+      <stop offset="100%" stop-color="#FF8324"/>
+    </linearGradient>
+    <linearGradient id="icon_grad_lower" x1="0%" y1="15%" x2="100%" y2="95%">
+      <stop offset="0%" stop-color="#FFE619"/>
+      <stop offset="52%" stop-color="#FFB916"/>
+      <stop offset="100%" stop-color="#FF6D1A"/>
+    </linearGradient>
+    <clipPath id="icon_clip_pillar">
+      <rect x="212.00" y="98.00" width="88.00" height="316.00" rx="3.00" ry="3.00"/>
+    </clipPath>
+    <mask id="icon_mask_upper">
+      <rect x="202.00" y="88.00" width="108.00" height="336.00" fill="white"/>
+      <g fill="black">
+        <circle cx="281.14" cy="104.29" r="1.35"/><circle cx="293.71" cy="104.29" r="1.70"/><circle cx="268.57" cy="116.86" r="1.26"/><circle cx="281.14" cy="116.86" r="1.60"/><circle cx="293.71" cy="116.86" r="1.97"/><circle cx="256.00" cy="129.43" r="1.19"/><circle cx="268.57" cy="129.43" r="1.50"/><circle cx="281.14" cy="129.43" r="1.86"/><circle cx="293.71" cy="129.43" r="2.24"/><circle cx="243.43" cy="142.00" r="1.14"/><circle cx="256.00" cy="142.00" r="1.43"/><circle cx="268.57" cy="142.00" r="1.76"/><circle cx="281.14" cy="142.00" r="2.13"/><circle cx="293.71" cy="142.00" r="2.52"/><circle cx="230.86" cy="154.57" r="1.14"/><circle cx="243.43" cy="154.57" r="1.38"/><circle cx="256.00" cy="154.57" r="1.68"/><circle cx="268.57" cy="154.57" r="2.03"/><circle cx="281.14" cy="154.57" r="2.40"/><circle cx="293.71" cy="154.57" r="2.80"/><circle cx="218.29" cy="167.14" r="1.21"/><circle cx="230.86" cy="167.14" r="1.38"/><circle cx="243.43" cy="167.14" r="1.64"/><circle cx="256.00" cy="167.14" r="1.95"/><circle cx="268.57" cy="167.14" r="2.30"/><circle cx="281.14" cy="167.14" r="2.68"/><circle cx="293.71" cy="167.14" r="3.08"/><circle cx="218.29" cy="179.71" r="1.46"/><circle cx="230.86" cy="179.71" r="1.63"/><circle cx="243.43" cy="179.71" r="1.90"/><circle cx="256.00" cy="179.71" r="2.22"/><circle cx="268.57" cy="179.71" r="2.58"/><circle cx="281.14" cy="179.71" r="2.96"/><circle cx="293.71" cy="179.71" r="3.37"/><circle cx="218.29" cy="192.29" r="1.71"/><circle cx="230.86" cy="192.29" r="1.89"/><circle cx="243.43" cy="192.29" r="2.17"/><circle cx="256.00" cy="192.29" r="2.49"/><circle cx="268.57" cy="192.29" r="2.86"/><circle cx="281.14" cy="192.29" r="3.25"/><circle cx="293.71" cy="192.29" r="3.67"/><circle cx="218.29" cy="204.86" r="1.98"/><circle cx="230.86" cy="204.86" r="2.16"/><circle cx="243.43" cy="204.86" r="2.44"/><circle cx="256.00" cy="204.86" r="2.78"/><circle cx="268.57" cy="204.86" r="3.15"/><circle cx="281.14" cy="204.86" r="3.55"/><circle cx="293.71" cy="204.86" r="3.97"/><circle cx="218.29" cy="217.43" r="2.25"/><circle cx="230.86" cy="217.43" r="2.43"/><circle cx="243.43" cy="217.43" r="2.72"/><circle cx="256.00" cy="217.43" r="3.06"/><circle cx="268.57" cy="217.43" r="3.44"/><circle cx="281.14" cy="217.43" r="3.84"/><circle cx="293.71" cy="217.43" r="4.27"/><circle cx="218.29" cy="230.00" r="2.53"/><circle cx="230.86" cy="230.00" r="2.71"/><circle cx="243.43" cy="230.00" r="3.01"/><circle cx="256.00" cy="230.00" r="3.35"/><circle cx="268.57" cy="230.00" r="3.73"/><circle cx="281.14" cy="230.00" r="4.14"/><circle cx="293.71" cy="230.00" r="4.57"/><circle cx="218.29" cy="242.57" r="2.81"/><circle cx="230.86" cy="242.57" r="3.00"/><circle cx="243.43" cy="242.57" r="3.30"/><circle cx="256.00" cy="242.57" r="3.65"/><circle cx="268.57" cy="242.57" r="4.03"/><circle cx="281.14" cy="242.57" r="4.44"/><circle cx="293.71" cy="242.57" r="4.88"/><circle cx="218.29" cy="255.14" r="3.09"/><circle cx="230.86" cy="255.14" r="3.29"/><circle cx="243.43" cy="255.14" r="3.59"/><circle cx="256.00" cy="255.14" r="3.94"/><circle cx="268.57" cy="255.14" r="4.33"/><circle cx="281.14" cy="255.14" r="4.75"/><circle cx="293.71" cy="255.14" r="5.19"/><circle cx="218.29" cy="267.71" r="3.38"/><circle cx="230.86" cy="267.71" r="3.58"/><circle cx="243.43" cy="267.71" r="3.89"/><circle cx="256.00" cy="267.71" r="4.24"/><circle cx="268.57" cy="267.71" r="4.64"/><circle cx="281.14" cy="267.71" r="5.06"/><circle cx="293.71" cy="267.71" r="5.50"/><circle cx="218.29" cy="280.29" r="3.64"/><circle cx="230.86" cy="280.29" r="3.88"/><circle cx="243.43" cy="280.29" r="4.19"/><circle cx="256.00" cy="280.29" r="4.55"/><circle cx="268.57" cy="280.29" r="4.94"/><circle cx="281.14" cy="280.29" r="5.37"/><circle cx="293.71" cy="280.29" r="5.81"/><circle cx="243.43" cy="292.86" r="4.49"/><circle cx="256.00" cy="292.86" r="4.85"/><circle cx="268.57" cy="292.86" r="5.25"/><circle cx="281.14" cy="292.86" r="5.68"/><circle cx="293.71" cy="292.86" r="6.13"/><circle cx="281.14" cy="305.43" r="5.95"/><circle cx="293.71" cy="305.43" r="6.42"/>
+      </g>
+    </mask>
+    <mask id="icon_mask_lower">
+      <rect x="202.00" y="88.00" width="108.00" height="336.00" fill="white"/>
+      <g fill="black">
+        <circle cx="230.86" cy="305.43" r="1.12"/><circle cx="243.43" cy="305.43" r="1.50"/><circle cx="256.00" cy="305.43" r="1.94"/><circle cx="268.57" cy="305.43" r="2.47"/><circle cx="230.86" cy="318.00" r="1.35"/><circle cx="243.43" cy="318.00" r="1.77"/><circle cx="256.00" cy="318.00" r="2.24"/><circle cx="268.57" cy="318.00" r="2.75"/><circle cx="281.14" cy="318.00" r="3.30"/><circle cx="293.71" cy="318.00" r="3.87"/><circle cx="218.29" cy="330.57" r="1.23"/><circle cx="230.86" cy="330.57" r="1.61"/><circle cx="243.43" cy="330.57" r="2.05"/><circle cx="256.00" cy="330.57" r="2.54"/><circle cx="268.57" cy="330.57" r="3.07"/><circle cx="281.14" cy="330.57" r="3.63"/><circle cx="293.71" cy="330.57" r="4.22"/><circle cx="218.29" cy="343.14" r="1.46"/><circle cx="230.86" cy="343.14" r="1.87"/><circle cx="243.43" cy="343.14" r="2.34"/><circle cx="256.00" cy="343.14" r="2.85"/><circle cx="268.57" cy="343.14" r="3.40"/><circle cx="281.14" cy="343.14" r="3.97"/><circle cx="293.71" cy="343.14" r="4.57"/><circle cx="218.29" cy="355.71" r="1.69"/><circle cx="230.86" cy="355.71" r="2.13"/><circle cx="243.43" cy="355.71" r="2.63"/><circle cx="256.00" cy="355.71" r="3.16"/><circle cx="268.57" cy="355.71" r="3.73"/><circle cx="281.14" cy="355.71" r="4.31"/><circle cx="293.71" cy="355.71" r="4.92"/><circle cx="218.29" cy="368.29" r="1.93"/><circle cx="230.86" cy="368.29" r="2.41"/><circle cx="243.43" cy="368.29" r="2.93"/><circle cx="256.00" cy="368.29" r="3.48"/><circle cx="268.57" cy="368.29" r="4.06"/><circle cx="281.14" cy="368.29" r="4.66"/><circle cx="293.71" cy="368.29" r="5.27"/><circle cx="218.29" cy="380.86" r="2.18"/><circle cx="230.86" cy="380.86" r="2.69"/><circle cx="243.43" cy="380.86" r="3.23"/><circle cx="256.00" cy="380.86" r="3.81"/><circle cx="268.57" cy="380.86" r="4.40"/><circle cx="281.14" cy="380.86" r="5.01"/><circle cx="293.71" cy="380.86" r="5.63"/><circle cx="218.29" cy="393.43" r="2.43"/><circle cx="230.86" cy="393.43" r="2.97"/><circle cx="243.43" cy="393.43" r="3.54"/><circle cx="256.00" cy="393.43" r="4.13"/><circle cx="268.57" cy="393.43" r="4.74"/><circle cx="281.14" cy="393.43" r="5.36"/><circle cx="293.71" cy="393.43" r="5.99"/><circle cx="218.29" cy="406.00" r="2.69"/><circle cx="230.86" cy="406.00" r="3.26"/><circle cx="243.43" cy="406.00" r="3.85"/><circle cx="256.00" cy="406.00" r="4.46"/><circle cx="268.57" cy="406.00" r="5.08"/><circle cx="281.14" cy="406.00" r="5.72"/><circle cx="293.71" cy="406.00" r="6.36"/><circle cx="218.29" cy="418.57" r="2.86"/><circle cx="230.86" cy="418.57" r="3.45"/><circle cx="243.43" cy="418.57" r="4.06"/><circle cx="256.00" cy="418.57" r="4.67"/><circle cx="268.57" cy="418.57" r="5.30"/><circle cx="281.14" cy="418.57" r="5.94"/><circle cx="293.71" cy="418.57" r="6.54"/>
+      </g>
+    </mask>
+  </defs>
+  <g clip-path="url(#icon_clip_pillar)">
+    <path d="M 212.00 98.00 L 300.00 98.00 L 300.00 304.98 Q 226.08 301.82 212.00 268.64 Z" fill="url(#icon_grad_upper)" mask="url(#icon_mask_upper)"/>
+    <path d="M 212.00 273.70 Q 226.08 306.88 300.00 310.04 L 300.00 414.00 L 212.00 414.00 Z" fill="url(#icon_grad_lower)" mask="url(#icon_mask_lower)"/>
+  </g>
+
+</svg>

@@ -4,37 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inkspire Studio</title>
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/img/inkspire-icon-32.png" sizes="32x32">
+<link rel="icon" href="/img/inkspire-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/inkspire-icon-180.png">
 <meta name="description" content="Inkspire Studio makes Morph Launcher for Android.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inkspire Studio">
+<meta property="og:title" content="Inkspire Studio">
+<meta property="og:description" content="We make apps for Android.">
+<meta property="og:image" content="https://inkspire-studio.net/img/inkspire-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://inkspire-studio.net/">
 <link rel="stylesheet" href="morph/site.css">
 <style>
+  /*
+    The studio's own page. The Morph card stays dark in both themes, on the same color as the screen wall's background,
+    so the wall's faded edge meets the card without a seam.
+  */
   .studio { min-height: 100vh; display: flex; flex-direction: column; }
-  .studio main { flex: 1; display: flex; align-items: center; }
-  .studio h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); margin: 0 0 1rem; font-weight: 800; }
-  .studio .lead { margin-bottom: 2.5rem; }
-  .app { display: grid; grid-template-columns: 6rem 1fr; gap: 1.5rem; align-items: center; text-decoration: none; }
-  .app .device { padding: 4%; border-radius: 1rem; }
-  .app .device img { border-radius: .7rem; }
-  .app h2 { font-size: 1.5rem; margin: 0 0 .3rem; }
-  .app p { margin: 0; color: var(--muted); }
+  .studio main { flex: 1; }
+
+  .intro { display: flex; align-items: center; justify-content: center; gap: 2rem; padding: 6rem 0 4rem; }
+  .intro img { width: 8rem; height: 8rem; flex-shrink: 0; border-radius: 1.75rem; box-shadow: var(--shadow); }
+  .intro h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); margin: 0 0 .4rem; font-weight: 800; }
+  .intro p { margin: 0; font-size: 1.2rem; color: var(--muted); }
+
+  .app-card {
+    display: grid; grid-template-columns: 1fr 1.15fr; min-height: 24rem; overflow: hidden;
+    border-radius: 1.5rem; background: #0c0813; color: #f3f3f6; box-shadow: var(--shadow);
+    margin-bottom: 5rem;
+  }
+  .app-info { padding: 3rem; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+  .app-id { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  .app-id img { width: 4rem; height: 4rem; flex-shrink: 0; }
+  .app-id h2 { font-size: 1.9rem; margin: 0; font-weight: 800; }
+  .app-id p { margin: .15rem 0 0; color: #a8a6b4; font-size: .95rem; }
+  .app-info > p { margin: 0 0 2rem; color: #c9c7d3; font-size: 1.08rem; max-width: 30rem; }
+  .app-card .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .app-card .button { background: #f3f3f6; color: #0c0813; border-color: #f3f3f6; }
+  .app-card .button.secondary { background: transparent; color: #f3f3f6; border-color: rgb(255 255 255 / .25); }
+  .app-art { position: relative; min-height: 18rem; }
+  .app-art img {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 30%);
+    mask-image: linear-gradient(to right, transparent, #000 30%);
+  }
+
+  @media (max-width: 860px) {
+    .app-card { grid-template-columns: 1fr; }
+    .app-art { order: -1; height: 18rem; }
+    .app-art img {
+      object-position: 60% 40%;
+      -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent);
+      mask-image: linear-gradient(to bottom, #000 60%, transparent);
+    }
+    .app-info { padding: 0 1.75rem 2rem; margin-top: -2rem; }
+  }
+  @media (max-width: 560px) {
+    .intro { gap: 1.1rem; padding: 3rem 0 2.5rem; }
+    .intro img { width: 4.75rem; height: 4.75rem; border-radius: 1.1rem; }
+    .intro p { font-size: 1.05rem; }
+    .app-id h2 { font-size: 1.5rem; }
+  }
 </style>
 </head>
 <body class="studio">
 
 <main>
-  <div class="wrap narrow">
-    <h1>Inkspire Studio</h1>
-    <p class="lead">We make apps for Android.</p>
-    <a class="card app" href="morph/">
-      <div class="device"><img src="morph/img/phone-home.webp" width="720" height="1592" alt=""></div>
+  <div class="wrap">
+    <header class="intro">
+      <img src="img/inkspire-icon.svg" width="512" height="512" alt="">
       <div>
-        <h2>Morph Launcher</h2>
-        <p>Design your own home screen: icons, wallpapers, widgets and layouts.</p>
+        <h1>Inkspire Studio</h1>
+        <p>We make apps for Android.</p>
       </div>
-    </a>
+    </header>
+
+    <article class="app-card">
+      <div class="app-info">
+        <div class="app-id">
+          <img src="favicon.svg" width="64" height="64" alt="">
+          <div>
+            <h2>Morph Launcher</h2>
+            <p>A home screen for Android</p>
+          </div>
+        </div>
+        <p>Design every part of your home screen: icons, wallpapers, widgets and layouts. Free to use, with no account, no
+          ads and no analytics.</p>
+        <div class="actions">
+          <a class="button" href="morph/">Explore Morph</a>
+          <a class="button secondary" href="https://play.google.com/store/apps/details?id=inkspire.morph.launcher">Get it on Google Play</a>
+        </div>
+      </div>
+      <div class="app-art">
+        <img src="morph/img/screen-wall.webp" width="1440" height="1040" alt="">
+      </div>
+    </article>
   </div>
 </main>
 
