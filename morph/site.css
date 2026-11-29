@@ -143,6 +143,13 @@ p { text-wrap: pretty; }
 .phones .device { flex: 0 1 15rem; }
 .phones .device:nth-child(2) { margin-top: 3rem; }
 
+.feature.stacked { grid-template-columns: 1fr; gap: 3rem; }
+.feature.stacked .feature-text { max-width: 40rem; }
+.strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; align-items: start; }
+.strip figure { margin: 0; }
+.strip figure:nth-child(even) { margin-top: 2.5rem; }
+.strip figcaption { margin-top: .85rem; text-align: center; font-size: .9rem; font-weight: 600; color: var(--muted); }
+
 .screens { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
 .screens.fold { grid-template-columns: 2.2fr 1fr; align-items: end; }
 
@@ -222,6 +229,12 @@ p { text-wrap: pretty; }
   .site-nav .button { display: none; }
   .wordmark span { display: none; }
   .phones { gap: .75rem; }
+  .strip {
+    grid-template-columns: repeat(5, 9.5rem); gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin: 0 -1.25rem; padding: 0 1.25rem 1rem;
+  }
+  .strip figure { scroll-snap-align: center; }
+  .strip figure:nth-child(even) { margin-top: 0; }
   .phones .device:nth-child(2) { margin-top: 1.5rem; }
   .screens.fold { grid-template-columns: 1fr; }
   .screens.fold .device:last-child { width: 55%; justify-self: center; }
